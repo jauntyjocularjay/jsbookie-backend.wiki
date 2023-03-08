@@ -4,8 +4,8 @@
 # To run the commands enter into shell:
 # sh .PushMergeDeletePrune.sh
 
-git config --global user.email "77408854+GeorgeSchafer@users.noreply.github.com"
-git config --global user.name "GeorgeSchafer"
+git config --global user.email "EMAIL"
+git config --global user.name "USER_NAME"
 
 # Push changes to Git
 git push origin NAME_OF_BRANCH # NAME_OF_BRANCH
