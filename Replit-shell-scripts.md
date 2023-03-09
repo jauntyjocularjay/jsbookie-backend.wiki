@@ -20,8 +20,12 @@ git push origin NAME_OF_BRANCH # NAME_OF_BRANCH
 git checkout main
 git merge NAME_OF_BRANCH # NAME_OF_BRANCH
 
-# Delete the working branch
-git branch --delete NAME_OF_BRANCH # NAME_OF_BRANCH
+# Choose one
+  # Return to the working branch
+  git checkout NAME_OF_BRANCH # NAME_OF_BRANCH
+  
+  # Delete the working branch
+  # git branch --delete NAME_OF_BRANCH # NAME_OF_BRANCH
 
 # Prune outstanding branches
 git remote prune origin
