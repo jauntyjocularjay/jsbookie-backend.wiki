@@ -1,7 +1,11 @@
-`.PushMergeDeletePrune.sh`
+# Merging to Github automatically
+
+Filename: `.GitMerge.sh`
 
 ```
 #!/bin/sh
+# Repo: jsbookie-backend
+
 # To run the commands enter into shell:
 # sh .PushMergeDeletePrune.sh
 
@@ -31,7 +35,7 @@ git merge $github_working_branch # NAME_OF_BRANCH
   # Delete the working branch
   # git branch --delete $github_working_branch # NAME_OF_BRANCH
 
-# Prune outstanding branches
-git remote prune origin
-git prune
+# Optional: Prune outstanding branches
+  # git remote prune origin
+  # git prune
 ```
